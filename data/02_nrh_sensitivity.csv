@@ -1,0 +1,7 @@
+scenario,valid_cities,FN,FN_percent,original_FN_retained_percent
+Original baseline,9713,4208,43.32,
+Reported 50-km search,9713,4204,43.28,98.17
+Elevation ±20 m,9713,4134,42.56,94.56
+Unweighted averaging,9713,3991,41.09,88.69
+Five nearest references,9713,4284,44.11,90.26
+At least ten references,9708,4197,43.23,97.6

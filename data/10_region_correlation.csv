@@ -1,0 +1,5 @@
+x_variable,y_variable,spearman_rho,p_value,n_regions
+mean_NRH_IAV,conditional_miss_rate,0.181282409,0.244671539,43
+median_ratio,conditional_miss_rate,-0.147504486,0.345207194,43
+mean_NRH_slope,conditional_miss_rate,-0.703291112,1.446006865e-07,43
+NRH_negative_share,conditional_miss_rate,0.664651319,1.169875476e-06,43

@@ -1,0 +1,4 @@
+﻿region,masked_sample_size,MAE_C,RMSE_C
+Southeast Asian monsoon region,9397038,0.959,1.177
+West African rainy-season region,7836569,0.933,1.067
+Amazon tropical rainforest region,11117944,0.989,1.196
