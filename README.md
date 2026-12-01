@@ -1,4 +1,4 @@
-# Observed urban heat trends miss warming above local natural reference conditions
+# Absolute urban heat trends miss warming relative to local natural references
 
 Source data and figure-generation scripts for the study of urban thermal trends in 9,713 global cities during 2001–2024.
 
